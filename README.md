@@ -1,6 +1,6 @@
 <img alt="Full Stack Developer. JavaScript, TypeScript, React.js, React Native, Node.js, Express.js, PostgreSQL." src="./assets/header.svg" width="100%" />
 
-# Full Stack Developer
+# Full Stack Developer · JavaScript, TypeScript, React.js, React Native, Node.js, Express.js, and PostgreSQL
 
 I build end-to-end software: database, backend (APIs) and frontend for web, mobile and desktop.
 
